@@ -1,7 +1,7 @@
 # CLAUDE.md
 
 ## O que é
-www.4online.pt: a página principal da 4online. Mostra os **serviços pagos** (SantosProxy, Santos Subtitles, Alto Mar) e os **projetos** (escola, casa, jogos), e é o "site do negócio" da conta Stripe partilhada (ver `/Users/pedrosantos/Code/PT-PT/docs/STRIPE-CONTA-PARTILHADA.md`).
+www.4online.pt: a página principal da 4online. Mostra os **serviços pagos** (SantosProxy, Santos Subtitles, Alto Mar) e os **projetos** (escola, casa, música e jogos), e é o "site do negócio" da conta Stripe partilhada (ver `/Users/pedrosantos/Code/PT-PT/docs/STRIPE-CONTA-PARTILHADA.md`).
 
 **Página estática, sem base de dados, sem login e sem backoffice** (decisão do Pedro, 16/11/2026). Os projetos são acrescentados, retirados ou reorganizados pelo Claude, a pedido do Pedro, editando o `index.html`.
 
@@ -19,5 +19,7 @@ www.4online.pt: a página principal da 4online. Mostra os **serviços pagos** (S
 - Cada serviço pago novo: cartão em "Serviços 4online" e linha na tabela "Pagamentos e apoio" (preços, termos, privacidade, reembolsos).
 - Tudo em PT-PT e EN.
 
-## Publicar
-Sem build. `vercel --prod --yes` nesta pasta (o push para o GitHub não faz deploy). Verificar em https://www.4online.pt.
+## Publicar (regra permanente)
+Sem build. O repositório GitHub (`PedroSantos-git/4online`, branch `main`) está ligado ao projeto `4online` na Vercel com deploy automático ativo.
+
+**Sempre que o código for alterado:** fazer `git add`, `git commit` e `git push origin main` automaticamente — a Vercel publica logo em `https://www.4online.pt`. Verificar o deploy e confirmar em https://www.4online.pt.
