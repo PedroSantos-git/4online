@@ -10,7 +10,8 @@ www.4online.pt: a página principal da 4online. Mostra os **serviços pagos** (S
 - `site.css`: estilo comum "4online Glass", **igual byte a byte** ao dos outros sites (`/Users/pedrosantos/Code/Proxy/public/site.css`, `/Users/pedrosantos/Code/PT-PT/assets/site.css`); ver `PT-PT/docs/VISUAL.md`. Nunca alterar só aqui.
 - `home.css`: estilos só desta página (cartões `.tile`, `.tile.service`, `.tile.wide`, sub-cartões `.sub`, grupos `h3.group`).
 - `app.js`: só o seletor de língua.
-- `icons/`: ícone 4online (`4online.svg`, `icon-512.png`, `apple-touch-icon.png`, `favicon-32.png`).
+- `icons/`: ícone 4online usado por esta página (`favicon-32.png`, `4online-64.png`, `apple-touch-icon.png`, `icon-512.png`), gerados a partir de `brand/`.
+- `brand/`: **marca oficial 4online** (fonte única para todos os projetos), publicada em `https://www.4online.pt/brand/`. Ver `brand/README.md`.
 - `img/`: capturas de ecrã de cada site (JPEG, 800 px de largura). Para atualizar uma: Chrome headless 1280×800 (`--force-dark-mode`) e `sips -s format jpeg -s formatOptions 72 --resampleWidth 800`.
 
 ## Regras
