@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Exemplo · conta-4online</title>
+<style>body{margin:0;min-height:100vh;font-family:-apple-system,system-ui,sans-serif;background:radial-gradient(circle at 20% 20%,#3b1d6b,#050816 60%);color:#fff}
+header{display:flex;justify-content:space-between;align-items:center;padding:16px 20px}h1{font-size:18px;margin:0}
+section{padding:0 20px 20px}p{color:#bbb;font-size:14px}</style>
+<script>
+// Simulação para testes locais: ?sessao=1 finge uma sessão; sem isso, fica «Entrar com 4online».
+const sim = new URLSearchParams(location.search).get("sessao");
+const fetchReal = window.fetch;
+window.fetch = (url, o) => String(url).includes("/api/auth/get-session")
+  ? Promise.resolve(new Response(JSON.stringify(sim ? { user: { name: "Pedro Miguel Fonseca Santos", email: "pedro@exemplo.pt", image: null } } : null), { status: 200 }))
+  : fetchReal(url, o);
+</script>
+<script src="conta-4online.js" defer></script>
+</head><body>
+<header><h1>App de exemplo</h1><conta-4online></conta-4online></header>
+<section><p>Página de teste do componente <code>&lt;conta-4online&gt;</code>. Abrir com <code>?sessao=1</code> para ver o estado com sessão.</p></section>
+</body></html>
