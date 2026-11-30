@@ -19,6 +19,7 @@ www.4online.pt: a página principal da 4online. Mostra os **serviços pagos** (S
 - Cartões de serviços e de projetos levam diretamente ao site (o cartão inteiro é um link). Projetos com várias partes usam um cartão com sub-cartões.
 - Cada serviço pago novo: cartão em "Serviços 4online" e linha na tabela "Pagamentos e apoio" (preços, termos, privacidade, reembolsos).
 - Tudo em PT-PT e EN.
+- **Todos os projetos de `~/Code`** (e os que só existem na Vercel) têm de estar nesta página, organizados por secção (Conta 4online, Escola e ensino, Casa e dia a dia, Música e jogos). As partes de um projeto ficam como sub-cartões do cartão principal (ex.: EduAIX → Plataforma, Aulas, Responder a um teste, Horários, Laboratório, Git da escola). Projeto ou parte nova → cartão/sub-cartão + captura em `img/`. Regra do Pedro (30/11/2026).
 
 ## Publicar (regra permanente)
 Sem build. O repositório GitHub (`PedroSantos-git/4online`, branch `main`) está ligado ao projeto `4online` na Vercel com deploy automático ativo.
