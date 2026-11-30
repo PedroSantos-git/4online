@@ -1,7 +1,7 @@
 # CLAUDE.md
 
 ## O que é
-www.4online.pt: a página principal da 4online. Mostra os **serviços pagos** (SantosProxy, Santos Subtitles, Alto Mar) e os **projetos** (escola, casa, música e jogos), e é o "site do negócio" da conta Stripe partilhada (ver `/Users/pedrosantos/Code/PT-PT/docs/STRIPE-CONTA-PARTILHADA.md`).
+www.4online.pt: a página principal da 4online. Mostra os **serviços pagos** (SantosProxy, Santos Subtitles, Alto Mar) e os **projetos** (conta 4online, escola, dia a dia, música e jogos), e é o "site do negócio" da conta Stripe partilhada (ver `/Users/pedrosantos/Code/PT-PT/docs/STRIPE-CONTA-PARTILHADA.md`).
 
 **Página estática, sem base de dados, sem login e sem backoffice** (decisão do Pedro, 16/11/2026). Os projetos são acrescentados, retirados ou reorganizados pelo Claude, a pedido do Pedro, editando o `index.html`.
 
@@ -19,7 +19,7 @@ www.4online.pt: a página principal da 4online. Mostra os **serviços pagos** (S
 - Cartões de serviços e de projetos levam diretamente ao site (o cartão inteiro é um link). Projetos com várias partes usam um cartão com sub-cartões.
 - Cada serviço pago novo: cartão em "Serviços 4online" e linha na tabela "Pagamentos e apoio" (preços, termos, privacidade, reembolsos).
 - Tudo em PT-PT e EN.
-- **Todos os projetos de `~/Code`** (e os que só existem na Vercel) têm de estar nesta página, organizados por secção (Conta 4online, Escola e ensino, Casa e dia a dia, Música e jogos). As partes de um projeto ficam como sub-cartões do cartão principal (ex.: EduAIX → Plataforma, Aulas, Responder a um teste, Horários, Laboratório, Git da escola). Projeto ou parte nova → cartão/sub-cartão + captura em `img/`. Regra do Pedro (30/11/2026).
+- **Só os projetos de `~/Code`, e todos eles,** estão nesta página (D1 do `~/Code/PLANO-GERAL.md`), organizados por secção (Conta 4online, Escola e ensino, Dia a dia, Música e jogos). As partes de um projeto ficam como sub-cartões do cartão principal (ex.: EduAIX → Plataforma, Aulas, Responder a um teste, Horários, Laboratório, Git da escola). Projeto ou parte nova → cartão/sub-cartão + captura em `img/`. Regra do Pedro (30/11/2026).
 
 ## Publicar (regra permanente)
 Sem build. O repositório GitHub (`PedroSantos-git/4online`, branch `main`) está ligado ao projeto `4online` na Vercel com deploy automático ativo.
