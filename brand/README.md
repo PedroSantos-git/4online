@@ -33,5 +33,8 @@ Cada projeto deve **copiar** os ficheiros de que precisa para a sua pasta `publi
 
 - Não deformar nem recortar o "4"; manter o quadrado arredondado.
 - Em fundos escuros usar o ícone tal como está; em fundos claros também funciona (o quadrado é escuro).
-- Para regenerar os tamanhos a partir de `original-icon.jpg`: recortar `(292, 290, 1758, 1757)` e aplicar
-  máscara de cantos arredondados com raio 365 px (ver histórico do git).
+- Para regenerar os tamanhos: `cd brand && python3 gerar-icone.py` (só precisa de Pillow). Recorta o quadrado de
+  `original-icon.jpg` `(292, 290, 1758, 1757)`, **centra o «4»** (no original está 138 px acima do centro; o fundo
+  é esticado/encolhido só na vertical, o «4» não é deformado) e aplica os cantos arredondados (raio 365 px).
+  Depois copiar os ficheiros para os projetos que os usam (`4online/icons/`, `4online/favicon.ico`,
+  `auth/public/logo-*.png`, `auth/src/app/{icon.png,apple-icon.png,favicon.ico}`, `EduAIX-Horarios/public/`).
