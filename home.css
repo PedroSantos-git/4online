@@ -43,7 +43,7 @@ a.tile:focus-visible { outline: 3px solid var(--accent-2); outline-offset: 3px; 
 .tile .go { margin-top: auto; padding-top: 8px; font-weight: 600; color: var(--link); font-size: 0.92rem; }
 .badges { display: flex; gap: 6px; flex-wrap: wrap; }
 .chip { font-size: 0.74rem; font-weight: 600; padding: 3px 9px; border-radius: 999px; background: var(--line); color: var(--muted); }
-.chip.paid { background: rgba(124, 58, 237, 0.16); color: var(--accent-2); }
+.chip.paid { background: var(--line); color: var(--fg); }
 .price { font-weight: 700; color: var(--fg) !important; }
 
 /* Serviços: cartões maiores */

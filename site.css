@@ -1,58 +1,68 @@
 /*
- * 4online Glass — estilo comum dos sites 4online (Santos Subtitles e SantosProxy).
- * ESTE FICHEIRO É PARTILHADO e tem de ser IGUAL nos dois repositórios:
- *   PT-PT/assets/site.css   e   Proxy/public/site.css
- * Ao alterar um, copiar para o outro. Ver docs/VISUAL.md.
+ * 4online Glass (estilo Sonyx) — estilo comum dos sites de serviço 4online.
+ * ESTE FICHEIRO É PARTILHADO e tem de ser IGUAL byte a byte em:
+ *   PT-PT/assets/site.css · Proxy/public/site.css · 4online/site.css · Alto Mar/public/site.css
+ * Ao alterar um, copiar para os outros. Ver PT-PT/docs/VISUAL.md.
  *
- * Inspirado no Liquid Glass (Apple, 2025): superfícies translúcidas com desfoque e brilho,
- * cápsulas flutuantes, cantos grandes. Tema claro/escuro automático; respeita
- * prefers-reduced-transparency e prefers-reduced-motion.
+ * Igual ao Sonyx (~/Code/Songs/src/styles.css, tokens --lg-*): Liquid Glass da Apple ao estilo Apple Music —
+ * fundo #f2f2f7 no claro e preto OLED no escuro, vidro translúcido sem cor, acento preto/branco.
+ * Tema claro/escuro automático; respeita prefers-reduced-transparency e prefers-reduced-motion.
  */
 
 :root {
 	color-scheme: light dark;
-	--bg: #eef0f7;
-	--fg: #14161d;
-	--muted: #555e6e;
-	--line: rgba(20, 22, 40, 0.1);
-	--glass: rgba(255, 255, 255, 0.55);
-	--glass-strong: rgba(255, 255, 255, 0.78);
-	--glass-border: rgba(255, 255, 255, 0.75);
-	--glass-shine: rgba(255, 255, 255, 0.9);
-	--shadow: 0 10px 30px rgba(30, 30, 80, 0.1), 0 2px 6px rgba(30, 30, 80, 0.06);
-	--accent: #4f46e5;
-	--accent-2: #7c3aed;
-	--accent-grad: linear-gradient(135deg, #7c3aed 0%, #4f46e5 100%);
+	--bg: #f2f2f7;
+	--fg: #000000;
+	--muted: rgba(60, 60, 67, 0.62);
+	--line: rgba(60, 60, 67, 0.12);
+	/* Liquid Glass (claro) — valores do Sonyx */
+	--glass: rgba(248, 248, 252, 0.58);
+	--glass-strong: rgba(250, 250, 254, 0.76);
+	--glass-border: rgba(255, 255, 255, 0.85);
+	--glass-shine: rgba(255, 255, 255, 0.95);
+	--shadow: 0 14px 36px rgba(0, 0, 0, 0.12), 0 1px 0 rgba(0, 0, 0, 0.08);
+	--accent: #111116;
+	--accent-2: #111116;
+	--accent-grad: linear-gradient(180deg, #2a2a30 0%, #111116 100%);
 	--accent-fg: #ffffff;
-	--link: #4338ca;
-	--good: #15803d;
-	--bad: #b91c1c;
-	--warn: #b45309;
-	--blob-1: rgba(139, 92, 246, 0.35);
-	--blob-2: rgba(79, 70, 229, 0.28);
-	--blob-3: rgba(236, 72, 153, 0.16);
+	--accent-glow: rgba(0, 0, 0, 0.22);
+	--focus: rgba(0, 0, 0, 0.14);
+	--link: #000000;
+	--good: #248a3d;
+	--bad: #d70015;
+	--warn: #b25000;
+	--blob-1: rgba(120, 120, 135, 0.1);
+	--blob-2: rgba(150, 150, 165, 0.08);
+	--blob-3: rgba(110, 110, 125, 0.06);
 	--radius: 22px;
 	--radius-sm: 14px;
-	--blur: blur(22px) saturate(180%);
+	--blur: blur(24px) saturate(180%);
 }
 @media (prefers-color-scheme: dark) {
 	:root {
-		--bg: #0b0c12;
-		--fg: #eceef4;
-		--muted: #a1a8b8;
+		--bg: #000000;
+		--fg: #ffffff;
+		--muted: rgba(235, 235, 245, 0.56);
 		--line: rgba(255, 255, 255, 0.09);
-		--glass: rgba(28, 30, 42, 0.5);
-		--glass-strong: rgba(30, 32, 46, 0.78);
-		--glass-border: rgba(255, 255, 255, 0.12);
-		--glass-shine: rgba(255, 255, 255, 0.18);
-		--shadow: 0 12px 34px rgba(0, 0, 0, 0.45), 0 2px 6px rgba(0, 0, 0, 0.3);
-		--link: #b4b9ff;
-		--good: #4ade80;
-		--bad: #f87171;
-		--warn: #fbbf24;
-		--blob-1: rgba(124, 58, 237, 0.32);
-		--blob-2: rgba(79, 70, 229, 0.28);
-		--blob-3: rgba(219, 39, 119, 0.14);
+		/* Liquid Glass (escuro: cristal sem cor sobre preto OLED) */
+		--glass: rgba(34, 34, 38, 0.46);
+		--glass-strong: rgba(38, 38, 44, 0.62);
+		--glass-border: rgba(255, 255, 255, 0.2);
+		--glass-shine: rgba(255, 255, 255, 0.32);
+		--shadow: 0 18px 44px rgba(0, 0, 0, 0.72), 0 1px 0 rgba(255, 255, 255, 0.14);
+		--accent: #ffffff;
+		--accent-2: #ffffff;
+		--accent-grad: linear-gradient(180deg, #ffffff 0%, #e8e8ed 100%);
+		--accent-fg: #000000;
+		--accent-glow: rgba(255, 255, 255, 0.16);
+		--focus: rgba(255, 255, 255, 0.18);
+		--link: #ffffff;
+		--good: #30d158;
+		--bad: #ff453a;
+		--warn: #ffd60a;
+		--blob-1: rgba(255, 255, 255, 0.05);
+		--blob-2: rgba(255, 255, 255, 0.035);
+		--blob-3: rgba(255, 255, 255, 0.025);
 	}
 }
 
@@ -63,7 +73,7 @@ body {
 	min-height: 100vh;
 	background: var(--bg);
 	color: var(--fg);
-	font: 16px/1.6 system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+	font: 16px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", system-ui, "Segoe UI", Roboto, sans-serif;
 	-webkit-font-smoothing: antialiased;
 	position: relative;
 	overflow-x: hidden;
@@ -85,7 +95,7 @@ body::before {
 
 a { color: var(--link); text-underline-offset: 2px; }
 [hidden] { display: none !important; }
-::selection { background: rgba(124, 58, 237, 0.3); }
+::selection { background: var(--focus); }
 
 /* ---------- Vidro ---------- */
 .glass, .top, .card, .grid article, .plan, footer, .msg, .seg, .table, .faq details, .lang-list {
@@ -168,10 +178,10 @@ p { margin: 0 0 12px; }
 	padding: 11px 22px;
 	text-decoration: none;
 	cursor: pointer;
-	box-shadow: 0 6px 18px rgba(79, 70, 229, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+	box-shadow: 0 6px 18px var(--accent-glow), inset 0 1px 0 rgba(255, 255, 255, 0.25);
 	transition: transform 0.15s ease, box-shadow 0.2s ease, filter 0.2s;
 }
-.btn:hover { filter: brightness(1.07); box-shadow: 0 8px 24px rgba(79, 70, 229, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.4); }
+.btn:hover { filter: brightness(1.07); box-shadow: 0 8px 24px var(--accent-glow), inset 0 1px 0 rgba(255, 255, 255, 0.3); }
 .btn:active { transform: scale(0.97); }
 .btn.small { padding: 7px 15px; font-size: 0.92rem; }
 .btn.ghost {
@@ -193,7 +203,7 @@ p { margin: 0 0 12px; }
 .grid p { margin: 6px 0 0; color: var(--muted); }
 .plan { display: flex; flex-direction: column; gap: 8px; transition: transform 0.2s ease; }
 .plan:hover { transform: translateY(-2px); }
-.plan.pop { border-color: rgba(124, 58, 237, 0.55); box-shadow: var(--shadow), 0 0 0 1px rgba(124, 58, 237, 0.35), inset 0 1px 0 var(--glass-shine); }
+.plan.pop { border-color: var(--accent); box-shadow: var(--shadow), 0 0 0 1px var(--accent), inset 0 1px 0 var(--glass-shine); }
 .plan ul { margin: 0 0 8px; padding-left: 20px; flex: 1; }
 .plan .n { font-size: 2rem; font-weight: 800; line-height: 1; letter-spacing: -0.02em; }
 .plan .u { color: var(--muted); font-size: 0.85rem; }
@@ -258,7 +268,7 @@ input[type="email"], input[type="text"], input[type="search"], input[type="passw
 	outline: none;
 	transition: border-color 0.2s, box-shadow 0.2s;
 }
-input:focus, select:focus { border-color: rgba(124, 58, 237, 0.7); box-shadow: 0 0 0 4px rgba(124, 58, 237, 0.18); }
+input:focus, select:focus { border-color: var(--accent); box-shadow: 0 0 0 4px var(--focus); }
 input.full { width: 100%; }
 label.field { display: block; margin: 12px 0 6px; color: var(--muted); font-size: 0.86rem; }
 .check { display: flex; gap: 10px; align-items: center; padding: 8px 2px; cursor: pointer; }
