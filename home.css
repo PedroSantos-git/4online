@@ -90,4 +90,8 @@ a.tile:focus-visible { outline: 3px solid var(--accent-2); outline-offset: 3px; 
 .top .auth-user[hidden], .top .auth [hidden] { display: none !important; }
 .top .auth-user img { width: 28px; height: 28px; border-radius: 50%; object-fit: cover; border: 1px solid var(--glass-border); }
 .top .auth-name { color: var(--fg); font-size: 0.92rem; font-weight: 600; max-width: 14ch; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-@media (max-width: 640px) { .top .auth-name { display: none; } }
+/* Ecrãs pequenos: a barra parte em duas linhas; a sessão fica na linha do logótipo, à direita. */
+@media (max-width: 680px) {
+	.top .auth { position: absolute; top: 8px; right: 8px; margin: 0; }
+	.top .auth-name { display: none; }
+}
