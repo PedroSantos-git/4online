@@ -36,6 +36,15 @@
 			<button type="button" data-set-lang="pt">PT</button>
 			<button type="button" data-set-lang="en">EN</button>
 		</div>
+		<!-- Login único 4online (auth.4online.pt): o app.js troca por nome + «Terminar sessão» quando há sessão. -->
+		<div class="auth" id="auth">
+			<a class="btn small" id="authLogin" href="https://auth.4online.pt/login?redirectTo=https%3A%2F%2Fwww.4online.pt%2F"><span lang="pt">Entrar</span><span lang="en">Sign in</span></a>
+			<span class="auth-user" id="authUser" hidden>
+				<img id="authPic" alt="" width="28" height="28" referrerpolicy="no-referrer" hidden />
+				<span class="auth-name" id="authName"></span>
+				<a class="btn small ghost" id="authLogout" href="https://auth.4online.pt/logout?redirectTo=https%3A%2F%2Fwww.4online.pt%2F"><span lang="pt">Terminar sessão</span><span lang="en">Sign out</span></a>
+			</span>
+		</div>
 	</nav>
 </header>
 
