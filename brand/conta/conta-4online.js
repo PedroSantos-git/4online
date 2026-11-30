@@ -12,7 +12,10 @@
  *   regressar="<url>"    para onde volta depois de entrar (por omissão a página atual)
  *   sair-para="<url>"    para onde vai depois de terminar sessão (por omissão a origem do site)
  *   compacto             só o avatar (sem nome), para barras estreitas
- * Eventos: «conta-4online:sessao» (detail = utilizador ou null).
+ *   externo              a app diz quem é o utilizador (não lê a sessão 4online): el.definir({ name, email, image })
+ *                        ou el.definir(null); «Terminar sessão» emite «conta-4online:sair» (a app faz o logout) —
+ *                        usado na EduAIX, que ainda aceita o login antigo do Supabase
+ * Eventos: «conta-4online:sessao» (detail = utilizador ou null); «conta-4online:sair» (só no modo externo).
  * Sessão: GET https://auth.4online.pt/api/auth/get-session com o cookie partilhado .4online.pt (CORS credenciado).
  */
 (() => {
@@ -74,8 +77,14 @@ button,a{font:inherit;color:var(--c-texto);text-decoration:none;cursor:pointer}
       const l = (this.getAttribute("lang") || document.documentElement.lang || "pt").slice(0, 2).toLowerCase();
       return TXT[l] || TXT.pt;
     }
+    /** Modo externo: a app define o utilizador (ou null para «Entrar com 4online»). */
+    definir(u) {
+      this.utilizador = u || null;
+      this.desenhar();
+    }
     connectedCallback() {
       this.desenhar();
+      if (this.hasAttribute("externo")) return;
       if (!pedidoSessao) {
         pedidoSessao = fetch(AUTH + "/api/auth/get-session", { credentials: "include", headers: { accept: "application/json" }, cache: "no-store" })
           .then((r) => (r.ok ? r.json() : null)).then((d) => (d && d.user) || null).catch(() => null);
@@ -129,13 +138,20 @@ button,a{font:inherit;color:var(--c-texto);text-decoration:none;cursor:pointer}
           <div class="menu vidro" role="menu" hidden>
             <div class="cab"><b>${esc(nomeTodo)}</b><small>${esc(u.email || "")}</small></div>
             <a class="item" role="menuitem" href="${AUTH}/conta">${I_CONTA}<span>${esc(t.conta)}</span></a>
-            <a class="item" role="menuitem" href="${esc(AUTH + "/logout?redirectTo=" + encodeURIComponent(sairPara))}">${I_SAIR}<span>${esc(t.sair)}</span></a>
+            ${this.hasAttribute("externo")
+              ? `<button class="item sair" role="menuitem" type="button">${I_SAIR}<span>${esc(t.sair)}</span></button>`
+              : `<a class="item" role="menuitem" href="${esc(AUTH + "/logout?redirectTo=" + encodeURIComponent(sairPara))}">${I_SAIR}<span>${esc(t.sair)}</span></a>`}
           </div>`;
       }
       html += "</span>";
       this.shadowRoot.innerHTML = html;
       const bt = this.shadowRoot.querySelector("button.bt");
       if (bt) bt.addEventListener("click", () => (this.shadowRoot.querySelector(".menu").hidden ? this.abrir() : this.fechar()));
+      const sair = this.shadowRoot.querySelector("button.sair");
+      if (sair) sair.addEventListener("click", () => {
+        this.fechar();
+        this.dispatchEvent(new CustomEvent("conta-4online:sair", { bubbles: true, composed: true }));
+      });
     }
   }
   customElements.define("conta-4online", Conta4online);
