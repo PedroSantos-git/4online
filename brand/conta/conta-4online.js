@@ -46,7 +46,7 @@ button,a{font:inherit;color:var(--c-texto);text-decoration:none;cursor:pointer}
   display:inline-flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;background:linear-gradient(135deg,#7C3AED,#EC4899);color:#fff}
 .nome{max-width:16ch;overflow:hidden;text-overflow:ellipsis}
 :host([compacto]) .nome,:host([compacto]) .seta{display:none}:host([compacto]) .bt{padding:0 5px}
-@media (max-width:560px){.nome,.seta{display:none}.bt.com{padding:0 5px}}
+@media (max-width:560px){.nome,.seta{display:none}.bt.com{padding:0 5px}.bt.entrar span{display:none}.bt.entrar{padding:0 5px}}
 .seta{width:10px;height:10px;opacity:.6}
 .menu{position:absolute;right:0;top:calc(100% + 8px);min-width:240px;padding:8px;border-radius:20px;background:var(--c-bg-forte);z-index:2147483000}
 .menu[hidden]{display:none}
@@ -113,7 +113,7 @@ button,a{font:inherit;color:var(--c-texto);text-decoration:none;cursor:pointer}
       let html = `<style>${CSS}</style><span class="raiz">`;
       if (!u) {
         // Enquanto carrega (undefined) mostra-se já o botão de entrar, para não «saltar» o layout.
-        html += `<a class="bt vidro" part="botao" href="${esc(AUTH + "/login?redirectTo=" + encodeURIComponent(regressar))}">
+        html += `<a class="bt vidro entrar" part="botao" aria-label="${esc(t.entrar)}" href="${esc(AUTH + "/login?redirectTo=" + encodeURIComponent(regressar))}">
           <img class="ic" src="${ICONE}" alt="" width="26" height="26"><span>${esc(t.entrar)}</span></a>`;
       } else {
         const nomeTodo = String(u.name || u.email || "").trim();
