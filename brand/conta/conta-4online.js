@@ -15,6 +15,8 @@
  *   externo              a app diz quem é o utilizador (não lê a sessão 4online): el.definir({ name, email, image })
  *                        ou el.definir(null); «Terminar sessão» emite «conta-4online:sair» (a app faz o logout) —
  *                        usado na EduAIX, que ainda aceita o login antigo do Supabase
+ *   <… slot="extra">     conteúdo próprio da app no menu, entre o nome e «Conta 4online» (ex.: o tema nos Horários)
+ *   No modo externo, `subtitulo` em definir({ …, subtitulo }) substitui o email por baixo do nome (ex.: «Professor»).
  * Eventos: «conta-4online:sessao» (detail = utilizador ou null); «conta-4online:sair» (só no modo externo).
  * Sessão: GET https://auth.4online.pt/api/auth/get-session com o cookie partilhado .4online.pt (CORS credenciado).
  */
@@ -57,7 +59,8 @@ button,a{font:inherit;color:var(--c-texto);text-decoration:none;cursor:pointer}
 .cab b{display:block;font-size:14px}.cab small{display:block;font-size:12px;color:var(--c-sub);margin-top:2px;overflow:hidden;text-overflow:ellipsis}
 .item{display:flex;align-items:center;gap:10px;width:100%;padding:10px;border:0;background:none;border-radius:12px;font-size:14px;text-align:left}
 .item:hover{background:var(--c-hover)}.item svg{width:18px;height:18px;opacity:.75;flex:none}
-.raiz{position:relative;display:inline-block}`;
+.raiz{position:relative;display:inline-block}
+.extra{display:contents}::slotted([slot=extra]){display:block;padding:4px 10px 8px}`;
   const SETA = '<svg class="seta" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5 5 6.5 8 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>';
   const I_CONTA = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>';
   const I_SAIR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3M10 17l5-5-5-5M15 12H4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
@@ -136,7 +139,8 @@ button,a{font:inherit;color:var(--c-texto);text-decoration:none;cursor:pointer}
         html += `<button class="bt vidro com" part="botao" type="button" aria-haspopup="menu" aria-expanded="false" aria-label="${esc(t.menu + ": " + nomeTodo)}">
             ${av}<span class="nome">${esc(curto)}</span>${SETA}</button>
           <div class="menu vidro" role="menu" hidden>
-            <div class="cab"><b>${esc(nomeTodo)}</b><small>${esc(u.email || "")}</small></div>
+            <div class="cab"><b>${esc(nomeTodo)}</b><small>${esc(u.subtitulo || u.email || "")}</small></div>
+            <div class="extra"><slot name="extra"></slot></div>
             <a class="item" role="menuitem" href="${AUTH}/conta">${I_CONTA}<span>${esc(t.conta)}</span></a>
             ${this.hasAttribute("externo")
               ? `<button class="item sair" role="menuitem" type="button">${I_SAIR}<span>${esc(t.sair)}</span></button>`
