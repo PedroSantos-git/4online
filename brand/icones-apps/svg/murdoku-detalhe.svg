@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="2048" height="2048"><style>@font-face{font-family:SFR;src:url('file:///System/Library/Fonts/SFNSRounded.ttf');font-weight:100 1000}text{font-family:SFR}</style>
+ <defs>
+  <radialGradient id="fV" cx="800" cy="170" r="620" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#8b5cf6"/><stop offset="35%" stop-color="#7C3AED" stop-opacity="0.85"/>
+    <stop offset="70%" stop-color="#2a1259" stop-opacity="0.55"/><stop offset="100%" stop-color="#050816" stop-opacity="0"/></radialGradient>
+  <radialGradient id="fM" cx="170" cy="860" r="560" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#EC4899" stop-opacity="0.9"/><stop offset="45%" stop-color="#be2a7a" stop-opacity="0.5"/>
+    <stop offset="100%" stop-color="#050816" stop-opacity="0"/></radialGradient>
+  <radialGradient id="fC" cx="990" cy="560" r="330" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.8"/><stop offset="55%" stop-color="#1a8fb0" stop-opacity="0.3"/>
+    <stop offset="100%" stop-color="#050816" stop-opacity="0"/></radialGradient>
+  <filter id="desfoque" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="130"/></filter>
+  <linearGradient id="vidroCor" x1="15%" y1="5%" x2="85%" y2="95%">
+    <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92"/>
+    <stop offset="45%" stop-color="#e9e3ff" stop-opacity="0.72"/>
+    <stop offset="100%" stop-color="#b9a6fb" stop-opacity="0.55"/>
+  </linearGradient>
+  <filter id="vidro" x="-25%" y="-25%" width="150%" height="150%" color-interpolation-filters="sRGB">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="30" result="b"/>
+    <feDiffuseLighting in="b" surfaceScale="16" diffuseConstant="1.1" lighting-color="#ffffff" result="dif">
+      <feDistantLight azimuth="225" elevation="52"/></feDiffuseLighting>
+    <feComposite in="dif" in2="SourceAlpha" operator="in" result="difIn"/>
+    <feBlend in="SourceGraphic" in2="difIn" mode="multiply" result="sombreado"/>
+    <feSpecularLighting in="b" surfaceScale="16" specularConstant="1.5" specularExponent="18" lighting-color="#ffffff" result="esp">
+      <feDistantLight azimuth="225" elevation="40"/></feSpecularLighting>
+    <feComposite in="esp" in2="SourceAlpha" operator="in" result="espIn"/>
+    <feComposite in="espIn" in2="sombreado" operator="arithmetic" k2="0.9" k3="1" result="luz"/>
+    <feGaussianBlur in="SourceAlpha" stdDeviation="5" result="b2"/>
+    <feComposite in="SourceAlpha" in2="b2" operator="arithmetic" k2="1" k3="-1" result="borda"/>
+    <feFlood flood-color="#ffffff" flood-opacity="0.85"/><feComposite in2="borda" operator="in" result="bordaLuz"/>
+    <feGaussianBlur in="SourceAlpha" stdDeviation="26" result="s"/><feOffset in="s" dy="30" result="so"/>
+    <feFlood flood-color="#0b0420" flood-opacity="0.7"/><feComposite in2="so" operator="in" result="sombra"/>
+    <feGaussianBlur in="SourceAlpha" stdDeviation="40" result="h"/>
+    <feFlood flood-color="#c4b5fd" flood-opacity="0.35"/><feComposite in2="h" operator="in" result="halo"/>
+    <feMerge><feMergeNode in="sombra"/><feMergeNode in="halo"/><feMergeNode in="luz"/><feMergeNode in="bordaLuz"/></feMerge>
+  </filter>
+  <filter id="brilho" x="-100%" y="-100%" width="300%" height="300%">
+    <feGaussianBlur in="SourceGraphic" stdDeviation="10" result="g"/>
+    <feMerge><feMergeNode in="g"/><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+ </defs><g filter="url(#brilho)"><text x="450" y="500" text-anchor="middle" font-family="SFR,'SF Pro Display','Helvetica Neue',Arial,sans-serif" style="font-weight:800" font-size="190" fill="#e0f2fe">?</text></g></svg>

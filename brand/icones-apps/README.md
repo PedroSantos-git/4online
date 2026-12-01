@@ -1,0 +1,27 @@
+# Ícones das apps 4online (estilo Sonyx) — Fase 4b do ~/Code/PLANO-GERAL.md
+
+Gerados por `gerar.py` (camadas pelo Chrome headless) + `vidro.py` (vidro 3D com numpy/scipy, fonte SF Pro Rounded).
+`python3 gerar.py` refaz tudo; `python3 gerar.py eduaix tcg` só alguns. Folha de aprovação: `folha.png`.
+Mestres a 1024 px em `png/<app>-1024.png`; camadas SVG em `svg/`.
+
+## Aprovados pelo Pedro (01/12/2026)
+| App | Ficheiro | Símbolo |
+|---|---|---|
+| Sonyx | `png/sonyx-nota-1024.png` | nota musical em vidro + ondas de som (opção **B**; a opção A, `sonyx`, não foi escolhida) |
+| 4online TCG | `png/tcg-1024.png` | cartas colecionáveis + raio (substitui o logo atual; revê a D8). Sem personagens de terceiros (Pikachu recusado: marca alheia) |
+| Alto Mar | `png/altomar-1024.png` | veleiro + ondas |
+| EduAIX | `png/eduaix-1024.png` | capelo + borla + estrela de IA |
+| Horários | `png/horarios-1024.png` | calendário + relógio |
+| SantosProxy | `png/proxy-1024.png` | globo + setas |
+| Santos Subtitles | `png/subtitles-1024.png` | balão de legenda |
+| OneNote+ | `png/onenote-1024.png` | folha de notas + «+» |
+| Porquinho | `png/porquinho-1024.png` | cara de porquinho |
+| Murdoku | `png/murdoku-1024.png` | lupa + «?» |
+| ContaExplica | `png/contaexplica-1024.png` | lâmpada |
+
+O 4online mantém o seu ícone (`brand/4online-icon-*`).
+
+## Por fazer (PENDENTE — só quando o Pedro disser)
+Aplicar em cada app todos os tamanhos: favicon (16/32/ico), apple-touch 180, PWA 192/512/maskable, AppIcon
+iOS/iPadOS/macOS/tvOS (incl. camadas e top shelf da Apple TV), Android adaptive (foreground/background) + Play 512;
+commit + push de cada repo e confirmar os sites publicados.
