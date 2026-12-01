@@ -18,6 +18,7 @@ Mestres a 1024 px em `png/<app>-1024.png`; camadas SVG em `svg/`.
 | Porquinho | `png/porquinho-1024.png` | cara de porquinho |
 | Murdoku | `png/murdoku-1024.png` | lupa + «?» |
 | ContaExplica | `png/contaexplica-1024.png` | lâmpada |
+| ops | `png/ops-1024.png` | «>_» em vidro + visto (aplicado em `ops/public/`) |
 
 O 4online mantém o seu ícone (`brand/4online-icon-*`).
 

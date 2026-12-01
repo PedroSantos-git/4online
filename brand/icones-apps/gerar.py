@@ -75,6 +75,12 @@ def letra(ch, x=512, y=690, tam=520, peso=820):
 C1, C2 = "#e0f2fe", "#bae6fd"   # cores do detalhe (iguais às barras do Sonyx)
 
 ICONES = {
+    # ops — linha de comando em vidro (> _) + visto de aprovação
+    "ops": dict(fundo=(820, 170, 170, 860, 990, 560),
+        glifo='''<g fill="none" stroke="url(#vidroCor)" stroke-linecap="round" stroke-linejoin="round" stroke-width="112">
+          <path d="M270 330 L470 512 L270 694"/><path d="M560 700 H760"/></g>''',
+        detalhe=f'''<g fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#brilho)">
+          <path d="M610 370 l62 62 l126 -140" stroke="{C1}" stroke-width="30"/></g>'''),
     # Sonyx (A) — «S» em vidro + barras de equalizador (como o atual, no novo vidro)
     "sonyx": dict(fundo=(820, 170, 170, 860, 980, 560), glifo=letra("S", tam=560, y=705),
         detalhe=f'''<g stroke-linecap="round" filter="url(#brilho)">
