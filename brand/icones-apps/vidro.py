@@ -76,3 +76,8 @@ def compor(prefixo, destino):
     out = out * (1 - da) + det[..., :3] * da
     img = Image.fromarray((np.clip(out, 0, 1) * 255 + 0.5).astype(np.uint8), "RGB")
     img.resize((W // 2, H // 2), Image.LANCZOS).save(destino, optimize=True)
+    # Camada da frente (vidro + detalhe, com transparência) para os ícones em camadas da Apple TV
+    alfa = np.clip(a + da[..., 0] * (1 - a), 0, 1)
+    rgb = (cor * (a * (1 - da[..., 0]))[..., None] + det[..., :3] * da) / np.maximum(alfa, 1e-6)[..., None]
+    frente = np.dstack([np.clip(rgb, 0, 1), alfa[..., None]])
+    Image.fromarray((frente * 255 + 0.5).astype(np.uint8), "RGBA").save(f"{prefixo}-frente.png", optimize=True)
