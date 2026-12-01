@@ -148,10 +148,77 @@ def aplicar(proj):
     return feitos
 
 
-if __name__ == "__main__":
+if __name__ == "__main__" and sys.argv[1:2] != ["kit"]:
     alvo = list(PROJETOS) if sys.argv[1:] == ["todos"] else sys.argv[1:]
     for p in alvo:
         r = aplicar(p)
         print(f"== {p}: {len(r)} ficheiros")
         for rel, info in r:
             print(f"   {info:>10}  {rel}")
+
+
+# ---------------- Kit completo por projeto (pedido do Pedro, 01/12/2026) ----------------
+# Em cada projeto, <repo>/brand/icones/ guarda TODOS os tipos de ícone, mesmo os que esse projeto ainda não usa.
+KIT_WEB = {"favicon-16.png": 16, "favicon-32.png": 32, "favicon-48.png": 48, "apple-touch-icon.png": 180,
+           "icon-192.png": 192, "icon-512.png": 512, "icon-maskable-512.png": 512, "icon-1024.png": 1024}
+KIT_MAC = [16, 32, 64, 128, 256, 512, 1024]
+KIT_ANDROID = {"mdpi": 48, "hdpi": 72, "xhdpi": 96, "xxhdpi": 144, "xxxhdpi": 192}
+KIT_TV = {"tvos/app-icon-back-400x240.png": (400, 240, "fundo"), "tvos/app-icon-front-400x240.png": (400, 240, "frente"),
+          "tvos/app-icon-back-800x480.png": (800, 480, "fundo"), "tvos/app-icon-front-800x480.png": (800, 480, "frente"),
+          "tvos/app-store-back-1280x768.png": (1280, 768, "fundo"), "tvos/app-store-front-1280x768.png": (1280, 768, "frente"),
+          "tvos/top-shelf-1920x720.png": (1920, 720, "tudo"), "tvos/top-shelf-3840x1440.png": (3840, 1440, "tudo"),
+          "tvos/top-shelf-wide-2320x720.png": (2320, 720, "tudo"), "tvos/top-shelf-wide-4640x1440.png": (4640, 1440, "tudo")}
+
+README_KIT = """# Ícones de {app}
+
+Gerados de `~/Code/4online/brand/icones-apps` (`aplicar.py kit`), ícone «{nome}» aprovado pelo Pedro a 01/12/2026.
+Todos os tipos ficam aqui, mesmo os que este projeto ainda não usa. Para refazer: `python3 aplicar.py kit {proj}`.
+
+- `web/` — favicon.ico (16+32+48), favicon-16/32/48.png, favicon.svg, apple-touch-icon.png (180), icon-192/512.png,
+  icon-maskable-512.png (PWA), icon-1024.png
+- `apple/` — ios-1024.png (iPhone/iPad, sem transparência), macos-<16…1024>.png, `tvos/` (camadas back/front do ícone
+  da Apple TV 400x240, 800x480, 1280x768 + Top Shelf 1920x720/3840x1440 e Wide 2320x720/4640x1440)
+- `android/` — mipmap-<densidade>/ic_launcher.png e ic_launcher_round.png, adaptive/ic_launcher_foreground.png e
+  ic_launcher_background.png (432 px), play-store-512.png, tv-banner-320x180.png e tv-banner-640x360.png
+"""
+
+
+def kit(proj):
+    nome = PROJETOS[proj][0]
+    base = f"{CODE}/{proj}/brand/icones"
+    n = 0
+
+    def gravar(rel, img):
+        nonlocal n
+        c = f"{base}/{rel}"
+        os.makedirs(os.path.dirname(c), exist_ok=True)
+        img.save(c, optimize=True)
+        n += 1
+    for f, l in KIT_WEB.items():
+        gravar(f"web/{f}", quadrado(nome, l))
+    os.makedirs(f"{base}/web", exist_ok=True)
+    quadrado(nome, 256).convert("RGBA").save(f"{base}/web/favicon.ico", sizes=[(16, 16), (32, 32), (48, 48)])
+    open(f"{base}/web/favicon.svg", "w").write(svg_com_png(nome))
+    gravar("apple/ios-1024.png", quadrado(nome, 1024))
+    for l in KIT_MAC:
+        gravar(f"apple/macos-{l}.png", quadrado(nome, l))
+    for rel, (w, h, so) in KIT_TV.items():
+        gravar(f"apple/{rel}", paisagem(nome, w, h, so=so, escala=1.0 if so != "tudo" else 1.15))
+    for dens, l in KIT_ANDROID.items():
+        gravar(f"android/mipmap-{dens}/ic_launcher.png", quadrado(nome, l))
+        gravar(f"android/mipmap-{dens}/ic_launcher_round.png", quadrado(nome, l, redondo=True))
+    fundo, frente = camadas(nome)
+    gravar("android/adaptive/ic_launcher_background.png", fundo.resize((432, 432), Image.LANCZOS))
+    gravar("android/adaptive/ic_launcher_foreground.png", frente.resize((432, 432), Image.LANCZOS))
+    gravar("android/play-store-512.png", quadrado(nome, 512))
+    gravar("android/tv-banner-320x180.png", paisagem(nome, 320, 180))
+    gravar("android/tv-banner-640x360.png", paisagem(nome, 640, 360))
+    app = {"Songs": "Sonyx", "PokCards": "4online TCG", "EduAIX-Horarios": "Horários", "Proxy": "SantosProxy",
+           "PT-PT": "Santos Subtitles", "OneNote": "OneNote+", "SudoMurder": "Murdoku", "Explicações": "ContaExplica"}.get(proj, proj)
+    open(f"{base}/README.md", "w").write(README_KIT.format(app=app, nome=nome, proj=proj))
+    return n + 2
+
+
+if __name__ == "__main__" and sys.argv[1:2] == ["kit"]:
+    for p in (list(PROJETOS) if sys.argv[2:] in ([], ["todos"]) else sys.argv[2:]):
+        print(p, kit(p), "ficheiros em brand/icones/")
