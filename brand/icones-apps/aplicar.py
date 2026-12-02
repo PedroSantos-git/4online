@@ -21,7 +21,9 @@ PROJETOS = {
               "public/icon-192.png", "public/icon-512.png", "public/icon-maskable-512.png", "public/icon.svg",
               "apps/apple/SonyxApp/Assets.xcassets/AppIcon.appiconset/*.png",
               "apps/android/app/src/main/res/drawable/sonyx_icon.png"]),
-    "PokCards": ("tcg", ["brand/icon*.png", "public/brand/icon*.png", "src/app/icon.png"]),
+    "PokCards": ("tcg", ["brand/icon*.png", "public/brand/icon*.png", "src/app/icon.png",
+                  "apps/apple/TCGApp/Assets.xcassets/AppIcon.appiconset/*.png",
+                  "apps/apple/TCGApp/Assets.xcassets/Logo.imageset/*.png"]),
     "Alto Mar": ("altomar", ["public/favicon-16x16.png", "public/favicon-32x32.png", "public/apple-touch-icon.png",
                  "public/icon-192.png", "public/icon-512.png", "public/icon-1024.png", "public/favicon.svg",
                  "apps/apple/AltoMarApp/Assets.xcassets/AppIcon.appiconset/*.png",
@@ -46,7 +48,8 @@ PROJETOS = {
 NOVOS = {
     "OneNote": {"src/app/icon.png": 512, "src/app/apple-icon.png": 180},
 }
-TVOS = {"Songs": "apps/apple/SonyxApp/Assets-tvOS.xcassets", "Alto Mar": "apps/apple/Assets-tvOS.xcassets"}
+TVOS = {"Songs": "apps/apple/SonyxApp/Assets-tvOS.xcassets", "Alto Mar": "apps/apple/Assets-tvOS.xcassets",
+        "PokCards": "apps/apple/Assets-tvOS.xcassets"}
 
 
 def mestre(nome):
