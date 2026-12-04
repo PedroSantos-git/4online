@@ -37,4 +37,4 @@ Cada projeto deve **copiar** os ficheiros de que precisa para a sua pasta `publi
   `original-icon.jpg` `(292, 290, 1758, 1757)`, **centra o «4»** (no original está 138 px acima do centro; o fundo
   é esticado/encolhido só na vertical, o «4» não é deformado) e aplica os cantos arredondados (raio 365 px).
   Depois copiar os ficheiros para os projetos que os usam (`4online/icons/`, `4online/favicon.ico`,
-  `auth/public/logo-*.png`, `auth/src/app/{icon.png,apple-icon.png,favicon.ico}`, `EduAIX-Horarios/public/`).
+  `auth/public/logo-*.png`, `auth/src/app/{icon.png,apple-icon.png,favicon.ico}`, `Horyx/public/`).

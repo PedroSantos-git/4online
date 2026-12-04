@@ -14,7 +14,7 @@
  *   compacto             só o avatar (sem nome), para barras estreitas
  *   externo              a app diz quem é o utilizador (não lê a sessão 4online): el.definir({ name, email, image })
  *                        ou el.definir(null); «Terminar sessão» emite «conta-4online:sair» (a app faz o logout) —
- *                        usado na EduAIX, que ainda aceita o login antigo do Supabase
+ *                        usado na Edyx, que ainda aceita o login antigo do Supabase
  *   <… slot="extra">     conteúdo próprio da app no menu, entre o nome e «Conta 4online» (ex.: o tema nos Horários)
  *   No modo externo, `subtitulo` em definir({ …, subtitulo }) substitui o email por baixo do nome (ex.: «Professor»).
  * Eventos: «conta-4online:sessao» (detail = utilizador ou null); «conta-4online:sair» (só no modo externo).

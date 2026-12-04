@@ -46,6 +46,6 @@ Deploy: push para `main` → Vercel (projeto `4online`); confirmar em https://ww
 - Tudo o resto em `brand/` (imagens, componente, scripts) é público: não pôr lá nada privado.
 - `index.html` carrega `/brand/conta/conta-4online.js`: não o excluir do deploy.
 - Componente da conta: editar só o `.src.js`, gerar, testar com `brand/conta/exemplo.html?sessao=1` e copiar o `.js` para
-  `~/Code/EduAIX/public/` e `~/Code/apps/public/`. Ver `brand/conta/README.md`.
+  `~/Code/Edyx/public/` e `~/Code/apps/public/`. Ver `brand/conta/README.md`.
 - Ícones das apps: `brand/icones-apps/README.md`. `aplicar.py` escreve **noutros projetos** (`<projeto>`, `todos` ou `kit <projeto>`):
   só com ícones aprovados.

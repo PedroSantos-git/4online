@@ -18,4 +18,4 @@ Regra D16 (`~/Code/PLANO-GERAL.md`, `~/.claude/CLAUDE.md` › Login): **o mesmo 
 ## Alterar
 Editar `conta-4online.src.js` e correr `python3 gerar.py` (embute o ícone 4online). Testar com `exemplo.html`
 (`?sessao=1` simula uma sessão). Depois copiar o `conta-4online.js` novo para todos os projetos que o usam:
-EduAIX (`public/conta-4online.js`). Modo `externo` para apps com outra sessão (EduAIX com o login antigo).
+Edyx (`public/conta-4online.js`). Modo `externo` para apps com outra sessão (Edyx com o login antigo).

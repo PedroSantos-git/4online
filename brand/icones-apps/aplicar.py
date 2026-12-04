@@ -29,7 +29,7 @@ PROJETOS = {
                  "apps/apple/AltoMarApp/Assets.xcassets/AppIcon.appiconset/*.png",
                  "apps/android/app/src/main/res/mipmap-*/ic_launcher*.png",
                  "apps/android/app/src/main/res/drawable/banner.png"]),
-    "EduAIX": ("eduaix", ["public/favicon.svg", "public/pwa/apple-touch-icon.png", "public/pwa/icon-192.png",
+    "Edyx": ("eduaix", ["public/favicon.svg", "public/pwa/apple-touch-icon.png", "public/pwa/icon-192.png",
                "public/pwa/icon-512.png", "portal-aulas/src/assets/favicon.svg",
                "apps/apple/Assets.xcassets/AppIcon.appiconset/*.png", "apps/apple/Assets-tvOS.xcassets/**/*.png",
                "apps/android/app/src/main/res/mipmap-*/ic_launcher*.png",
@@ -124,9 +124,9 @@ def substituir(caminho, nome):
 
 
 def criar_tvos(proj, pasta_rel):
-    """Copia a estrutura do ícone em camadas da Apple TV da EduAIX (Contents.json) e gera as imagens."""
+    """Copia a estrutura do ícone em camadas da Apple TV da Edyx (Contents.json) e gera as imagens."""
     import shutil
-    src = f"{CODE}/EduAIX/apps/apple/Assets-tvOS.xcassets"
+    src = f"{CODE}/Edyx/apps/apple/Assets-tvOS.xcassets"
     dst = f"{CODE}/{proj}/{pasta_rel}"
     if not os.path.exists(dst):
         shutil.copytree(src, dst)

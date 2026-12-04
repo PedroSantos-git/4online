@@ -115,7 +115,7 @@ ICONES = {
           <path d="M210 660 H814 C786 750 712 794 626 794 H398 C312 794 238 750 210 660 Z"/></g>''',
         detalhe=f'''<g fill="none" stroke-linecap="round" filter="url(#brilho)">
           <path d="M250 866 q33 -28 66 0 t66 0 t66 0 t66 0 t66 0 t66 0 t66 0 t66 0" stroke="{C1}" stroke-width="15"/></g>'''),
-    # EduAIX — capelo (faculdade) + borla + estrela de IA
+    # Edyx — capelo (faculdade) + borla + estrela de IA
     "eduaix": dict(fundo=(800, 160, 160, 860, 990, 520),
         glifo='''<g fill="url(#vidroCor)">
           <path d="M512 240 L812 366 L512 492 L212 366 Z"/>
@@ -184,7 +184,7 @@ ICONES = {
           <g stroke="{C2}" stroke-width="14"><path d="M512 130 V176"/><path d="M300 210 l32 32"/><path d="M724 210 l-32 32"/><path d="M220 420 H264"/><path d="M760 420 H804"/></g></g>'''),
 }
 
-NOMES = {"sonyx": "Sonyx (A: S)", "sonyx-nota": "Sonyx (B: nota)", "tcg": "4online TCG", "altomar": "Alto Mar", "eduaix": "EduAIX", "horarios": "Horários", "proxy": "SantosProxy", "subtitles": "Santos Subtitles",
+NOMES = {"sonyx": "Sonyx (A: S)", "sonyx-nota": "Sonyx (B: nota)", "tcg": "4online TCG", "altomar": "Alto Mar", "eduaix": "Edyx", "horarios": "Horários", "proxy": "SantosProxy", "subtitles": "Santos Subtitles",
          "onenote": "OneNote+", "porquinho": "Porquinho", "murdoku": "Murdoku", "contaexplica": "ContaExplica"}
 
 
