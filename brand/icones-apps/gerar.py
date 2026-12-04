@@ -226,7 +226,7 @@ def main():
         print("ok", n)
     # Folha de aprovação: 3x3, cantos arredondados como no iPhone, com o nome por baixo (+ Sonyx como referência)
     atuais = {"4online": ("4online (atual)", "~/Code/4online/brand/4online-icon-512.png"),
-              "sonyx": ("Sonyx (atual)", "~/Code/Songs/public/icon-512.png"),
+              "sonyx": ("Sonyx (atual)", "~/Code/Sonyx/public/icon-512.png"),
               "tcg": ("4online TCG (atual)", "~/Code/PokCards/public/brand/icon-512.png")}
     itens = [(t, "file://" + os.path.expanduser(f)) for t, f in atuais.values()]
     itens += [(NOMES[n], f"file://{AQUI}/png/{n}-1024.png") for n in ICONES]

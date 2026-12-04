@@ -17,7 +17,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 CODE = os.path.expanduser("~/Code")
 
 PROJETOS = {
-    "Songs": ("sonyx-nota", ["public/apple-touch-icon.png", "public/favicon-16.png", "public/favicon-32.png",
+    "Sonyx": ("sonyx-nota", ["public/apple-touch-icon.png", "public/favicon-16.png", "public/favicon-32.png",
               "public/icon-192.png", "public/icon-512.png", "public/icon-maskable-512.png", "public/icon.svg",
               "apps/apple/SonyxApp/Assets.xcassets/AppIcon.appiconset/*.png",
               "apps/android/app/src/main/res/drawable/sonyx_icon.png"]),
@@ -34,7 +34,7 @@ PROJETOS = {
                "apps/apple/Assets.xcassets/AppIcon.appiconset/*.png", "apps/apple/Assets-tvOS.xcassets/**/*.png",
                "apps/android/app/src/main/res/mipmap-*/ic_launcher*.png",
                "apps/android/app/src/main/res/drawable/brand_icon.png"]),
-    "EduAIX-Horarios": ("horarios", ["public/apple-touch-icon.png", "public/favicon-32.png", "public/icone-maskable-512.png",
+    "Horyx": ("horarios", ["public/apple-touch-icon.png", "public/favicon-32.png", "public/icone-maskable-512.png",
                         "apps/apple/Assets.xcassets/AppIcon.appiconset/*.png",
                         "apps/android/app/src/main/res/mipmap-*/ic_launcher*.png"]),
     "Proxy": ("proxy", ["public/icons/*.png", "public/icons/*.svg"]),
@@ -48,7 +48,7 @@ PROJETOS = {
 NOVOS = {
     "OneNote": {"src/app/icon.png": 512, "src/app/apple-icon.png": 180},
 }
-TVOS = {"Songs": "apps/apple/SonyxApp/Assets-tvOS.xcassets", "Alto Mar": "apps/apple/Assets-tvOS.xcassets",
+TVOS = {"Sonyx": "apps/apple/SonyxApp/Assets-tvOS.xcassets", "Alto Mar": "apps/apple/Assets-tvOS.xcassets",
         "PokCards": "apps/apple/Assets-tvOS.xcassets"}
 
 
@@ -216,7 +216,7 @@ def kit(proj):
     gravar("android/play-store-512.png", quadrado(nome, 512))
     gravar("android/tv-banner-320x180.png", paisagem(nome, 320, 180))
     gravar("android/tv-banner-640x360.png", paisagem(nome, 640, 360))
-    app = {"Songs": "Sonyx", "PokCards": "4online TCG", "EduAIX-Horarios": "Horários", "Proxy": "SantosProxy",
+    app = {"Sonyx": "Sonyx", "PokCards": "4online TCG", "Horyx": "Horyx", "Proxy": "SantosProxy",
            "PT-PT": "Santos Subtitles", "OneNote": "OneNote+", "SudoMurder": "Murdoku", "Explicações": "ContaExplica"}.get(proj, proj)
     open(f"{base}/README.md", "w").write(README_KIT.format(app=app, nome=nome, proj=proj))
     return n + 2
