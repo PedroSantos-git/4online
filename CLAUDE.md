@@ -11,7 +11,7 @@ Página principal da 4online (https://www.4online.pt): montra dos serviços pago
 HTML, CSS e JavaScript puros; sem `package.json`, build, testes ou lint.
 - `index.html`: todo o conteúdo em PT e EN (`<span lang="pt">` / `<span lang="en">`); o script no `<head>` escolhe a língua antes de desenhar.
 - `app.js`: seletor de língua; tem o título da página nas duas línguas e troca os links com `data-en`.
-- `site.css`: estilo comum, igual **byte a byte** em `~/Code/Proxy/public/`, `~/Code/PT-PT/assets/` e `~/Code/Alto Mar/public/`.
+- `site.css`: estilo comum, igual **byte a byte** em `~/Code/Proxy/public/`, `~/Code/PT-PT/assets/` e `~/Code/Nautyx/public/`.
   Nunca alterar só aqui (ver `~/Code/PT-PT/docs/VISUAL.md`); conferir com `md5 -q <os quatro ficheiros>`.
 - `home.css`: só desta página (`.tile`, `.tile.service`, `.tile.wide`, sub-cartões `.sub`, grupos `h3.group`).
 - `icons/` e `favicon.ico`: ícones desta página, copiados de `brand/`.

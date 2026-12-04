@@ -184,7 +184,7 @@ ICONES = {
           <g stroke="{C2}" stroke-width="14"><path d="M512 130 V176"/><path d="M300 210 l32 32"/><path d="M724 210 l-32 32"/><path d="M220 420 H264"/><path d="M760 420 H804"/></g></g>'''),
 }
 
-NOMES = {"sonyx": "Sonyx (A: S)", "sonyx-nota": "Sonyx (B: nota)", "tcg": "4online TCG", "altomar": "Alto Mar", "eduaix": "Edyx", "horarios": "Horários", "proxy": "SantosProxy", "subtitles": "Santos Subtitles",
+NOMES = {"sonyx": "Sonyx (A: S)", "sonyx-nota": "Sonyx (B: nota)", "tcg": "4online TCG", "altomar": "Nautyx", "eduaix": "Edyx", "horarios": "Horários", "proxy": "SantosProxy", "subtitles": "Santos Subtitles",
          "onenote": "OneNote+", "porquinho": "Porquinho", "murdoku": "Murdoku", "contaexplica": "ContaExplica"}
 
 

@@ -9,7 +9,7 @@ Mestres a 1024 px em `png/<app>-1024.png`; camadas SVG em `svg/`.
 |---|---|---|
 | Sonyx | `png/sonyx-nota-1024.png` | nota musical em vidro + ondas de som (opção **B**; a opção A, `sonyx`, não foi escolhida) |
 | 4online TCG | `png/tcg-1024.png` | cartas colecionáveis + raio (substitui o logo atual; revê a D8). Sem personagens de terceiros (Pikachu recusado: marca alheia) |
-| Alto Mar | `png/altomar-1024.png` | veleiro + ondas |
+| Nautyx | `png/altomar-1024.png` | veleiro + ondas |
 | Edyx | `png/eduaix-1024.png` | capelo + borla + estrela de IA |
 | Horários | `png/horarios-1024.png` | calendário + relógio |
 | SantosProxy | `png/proxy-1024.png` | globo + setas |
