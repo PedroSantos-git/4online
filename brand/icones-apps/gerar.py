@@ -182,6 +182,7 @@ ICONES = {
         detalhe=f'''<g fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#brilho)">
           <path d="M462 590 V500 l25 -32 l25 32 l25 -32 l25 32 V590" stroke="{C1}" stroke-width="13"/>
           <g stroke="{C2}" stroke-width="14"><path d="M512 130 V176"/><path d="M300 210 l32 32"/><path d="M724 210 l-32 32"/><path d="M220 420 H264"/><path d="M760 420 H804"/></g></g>'''),
+    # Deployx — foguete em vidro + chama (opção B de 4, escolhida pelo Pedro a 05/12/2026)
     "deployx-foguete": dict(fundo=(820, 170, 170, 860, 990, 560),
         glifo='''<g fill="url(#vidroCor)">
           <path d="M512 150 C612 230 650 340 650 470 V650 H374 V470 C374 340 412 230 512 150 Z"/>
