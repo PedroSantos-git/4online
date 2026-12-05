@@ -216,7 +216,7 @@ def kit(proj):
     gravar("android/play-store-512.png", quadrado(nome, 512))
     gravar("android/tv-banner-320x180.png", paisagem(nome, 320, 180))
     gravar("android/tv-banner-640x360.png", paisagem(nome, 640, 360))
-    app = {"Sonyx": "Sonyx", "PokCards": "4online TCG", "Horyx": "Horyx", "Proxy": "SantosProxy",
+    app = {"Sonyx": "Sonyx", "PokCards": "4online TCG", "Horyx": "Horyx", "Tunyx": "Tunyx",
            "OneNote": "OneNote+", "Explicações": "ContaExplica"}.get(proj, proj)
     open(f"{base}/README.md", "w").write(README_KIT.format(app=app, nome=nome, proj=proj))
     return n + 2

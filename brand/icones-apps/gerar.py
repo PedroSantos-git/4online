@@ -138,7 +138,7 @@ ICONES = {
           <circle cx="652" cy="600" r="76" fill="#1e1136" opacity="0.55"/>
           <circle cx="652" cy="600" r="62" fill="none" stroke="{C1}" stroke-width="13"/>
           <path d="M652 562 v40 l28 18" fill="none" stroke="{C2}" stroke-width="12" stroke-linecap="round"/></g>'''),
-    # SantosProxy — globo (rede) + setas de ida e volta
+    # Tunyx (antes SantosProxy) — globo (rede) + setas de ida e volta
     "proxy": dict(fundo=(800, 150, 190, 880, 990, 560),
         glifo='''<circle cx="500" cy="500" r="262" fill="url(#vidroCor)"/>''',
         detalhe=f'''<g fill="none" stroke-linecap="round" filter="url(#brilho)">
@@ -193,7 +193,7 @@ ICONES = {
           <path d="M812 200 q9 46 52 55 q-43 9 -52 55 q-9 -46 -52 -55 q43 -9 52 -55z" fill="{C1}"/></g>'''),
 }
 
-NOMES = {"sonyx": "Sonyx (A: S)", "sonyx-nota": "Sonyx (B: nota)", "tcg": "4online TCG", "altomar": "Nautyx", "eduaix": "Edyx", "horarios": "Horários", "proxy": "SantosProxy", "subtitles": "Subyx",
+NOMES = {"sonyx": "Sonyx (A: S)", "sonyx-nota": "Sonyx (B: nota)", "tcg": "4online TCG", "altomar": "Nautyx", "eduaix": "Edyx", "horarios": "Horários", "proxy": "Tunyx", "subtitles": "Subyx",
          "onenote": "OneNote+", "porquinho": "Bolotyx", "murdoku": "Murdyx", "contaexplica": "ContaExplica", "deployx-foguete": "Deployx"}
 
 
