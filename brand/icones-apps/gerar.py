@@ -182,10 +182,18 @@ ICONES = {
         detalhe=f'''<g fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#brilho)">
           <path d="M462 590 V500 l25 -32 l25 32 l25 -32 l25 32 V590" stroke="{C1}" stroke-width="13"/>
           <g stroke="{C2}" stroke-width="14"><path d="M512 130 V176"/><path d="M300 210 l32 32"/><path d="M724 210 l-32 32"/><path d="M220 420 H264"/><path d="M760 420 H804"/></g></g>'''),
+    "deployx-foguete": dict(fundo=(820, 170, 170, 860, 990, 560),
+        glifo='''<g fill="url(#vidroCor)">
+          <path d="M512 150 C612 230 650 340 650 470 V650 H374 V470 C374 340 412 230 512 150 Z"/>
+          <path d="M374 500 L276 640 V730 L374 670 Z"/><path d="M650 500 L748 640 V730 L650 670 Z"/></g>''',
+        detalhe=f'''<g filter="url(#brilho)">
+          <circle cx="512" cy="410" r="62" fill="#1e1136" opacity="0.5"/><circle cx="512" cy="410" r="62" fill="none" stroke="{C1}" stroke-width="14"/>
+          <path d="M440 680 Q512 900 584 680 Z" fill="#fde68a" stroke="#fef3c7" stroke-width="6" stroke-linejoin="round"/>
+          <path d="M812 200 q9 46 52 55 q-43 9 -52 55 q-9 -46 -52 -55 q43 -9 52 -55z" fill="{C1}"/></g>'''),
 }
 
 NOMES = {"sonyx": "Sonyx (A: S)", "sonyx-nota": "Sonyx (B: nota)", "tcg": "4online TCG", "altomar": "Nautyx", "eduaix": "Edyx", "horarios": "Horários", "proxy": "SantosProxy", "subtitles": "Santos Subtitles",
-         "onenote": "OneNote+", "porquinho": "Porquinho", "murdoku": "Murdoku", "contaexplica": "ContaExplica"}
+         "onenote": "OneNote+", "porquinho": "Porquinho", "murdoku": "Murdoku", "contaexplica": "ContaExplica", "deployx-foguete": "Deployx"}
 
 
 def camadas(nome):
