@@ -193,7 +193,7 @@ ICONES = {
           <path d="M812 200 q9 46 52 55 q-43 9 -52 55 q-9 -46 -52 -55 q43 -9 52 -55z" fill="{C1}"/></g>'''),
 }
 
-NOMES = {"sonyx": "Sonyx (A: S)", "sonyx-nota": "Sonyx (B: nota)", "tcg": "4online TCG", "altomar": "Nautyx", "eduaix": "Edyx", "horarios": "Horários", "proxy": "SantosProxy", "subtitles": "Santos Subtitles",
+NOMES = {"sonyx": "Sonyx (A: S)", "sonyx-nota": "Sonyx (B: nota)", "tcg": "4online TCG", "altomar": "Nautyx", "eduaix": "Edyx", "horarios": "Horários", "proxy": "SantosProxy", "subtitles": "Subyx",
          "onenote": "OneNote+", "porquinho": "Bolotyx", "murdoku": "Murdyx", "contaexplica": "ContaExplica", "deployx-foguete": "Deployx"}
 
 

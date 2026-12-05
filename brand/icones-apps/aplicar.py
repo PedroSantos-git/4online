@@ -38,7 +38,7 @@ PROJETOS = {
                         "apps/apple/Assets.xcassets/AppIcon.appiconset/*.png",
                         "apps/android/app/src/main/res/mipmap-*/ic_launcher*.png"]),
     "Proxy": ("proxy", ["public/icons/*.png", "public/icons/*.svg"]),
-    "PT-PT": ("subtitles", []),
+    "Subyx": ("subtitles", []),
     "OneNote": ("onenote", ["src/app/favicon.ico"]),
     "Bolotyx": ("porquinho", []),
     "Murdyx": ("murdoku", []),
@@ -217,7 +217,7 @@ def kit(proj):
     gravar("android/tv-banner-320x180.png", paisagem(nome, 320, 180))
     gravar("android/tv-banner-640x360.png", paisagem(nome, 640, 360))
     app = {"Sonyx": "Sonyx", "PokCards": "4online TCG", "Horyx": "Horyx", "Proxy": "SantosProxy",
-           "PT-PT": "Santos Subtitles", "OneNote": "OneNote+", "Explicações": "ContaExplica"}.get(proj, proj)
+           "OneNote": "OneNote+", "Explicações": "ContaExplica"}.get(proj, proj)
     open(f"{base}/README.md", "w").write(README_KIT.format(app=app, nome=nome, proj=proj))
     return n + 2
 

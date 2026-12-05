@@ -4,15 +4,15 @@ Repositório **público**: nada de dados pessoais, chaves, servidores ou caminho
 
 ## Objetivo
 Página principal da 4online (https://www.4online.pt): montra dos serviços pagos e dos projetos, fonte da marca, e "site do negócio" dos pagamentos
-(ver `~/Code/PT-PT/docs/STRIPE-CONTA-PARTILHADA.md`). Estática, **sem base de dados e sem backoffice**; a única parte com sessão é o botão
+(ver `~/Code/Subyx/docs/STRIPE-CONTA-PARTILHADA.md`). Estática, **sem base de dados e sem backoffice**; a única parte com sessão é o botão
 `<conta-4online>` no cabeçalho. O conteúdo muda editando o `index.html`, a pedido do Pedro.
 
 ## Stack e ficheiros
 HTML, CSS e JavaScript puros; sem `package.json`, build, testes ou lint.
 - `index.html`: todo o conteúdo em PT e EN (`<span lang="pt">` / `<span lang="en">`); o script no `<head>` escolhe a língua antes de desenhar.
 - `app.js`: seletor de língua; tem o título da página nas duas línguas e troca os links com `data-en`.
-- `site.css`: estilo comum, igual **byte a byte** em `~/Code/Proxy/public/`, `~/Code/PT-PT/assets/` e `~/Code/Nautyx/public/`.
-  Nunca alterar só aqui (ver `~/Code/PT-PT/docs/VISUAL.md`); conferir com `md5 -q <os quatro ficheiros>`.
+- `site.css`: estilo comum, igual **byte a byte** em `~/Code/Proxy/public/`, `~/Code/Subyx/assets/` e `~/Code/Nautyx/public/`.
+  Nunca alterar só aqui (ver `~/Code/Subyx/docs/VISUAL.md`); conferir com `md5 -q <os quatro ficheiros>`.
 - `home.css`: só desta página (`.tile`, `.tile.service`, `.tile.wide`, sub-cartões `.sub`, grupos `h3.group`).
 - `icons/` e `favicon.ico`: ícones desta página, copiados de `brand/`.
 - `img/`: capturas dos sites (JPEG, 800 px de largura).
