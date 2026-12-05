@@ -39,14 +39,14 @@ PROJETOS = {
                         "apps/android/app/src/main/res/mipmap-*/ic_launcher*.png"]),
     "Proxy": ("proxy", ["public/icons/*.png", "public/icons/*.svg"]),
     "Subyx": ("subtitles", []),
-    "OneNote": ("onenote", ["src/app/favicon.ico"]),
+    "Inkyx": ("onenote", ["src/app/favicon.ico"]),
     "Bolotyx": ("porquinho", []),
     "Murdyx": ("murdoku", []),
     "Explicações": ("contaexplica", ["favicon.svg"]),
 }
 # Ficheiros novos (caminho → tamanho) para projetos sem conjunto de ícones completo
 NOVOS = {
-    "OneNote": {"src/app/icon.png": 512, "src/app/apple-icon.png": 180},
+    "Inkyx": {"src/app/icon.png": 512, "src/app/apple-icon.png": 180},
 }
 TVOS = {"Sonyx": "apps/apple/SonyxApp/Assets-tvOS.xcassets", "Nautyx": "apps/apple/Assets-tvOS.xcassets",
         "Tradyx": "apps/apple/Assets-tvOS.xcassets"}
@@ -217,7 +217,7 @@ def kit(proj):
     gravar("android/tv-banner-320x180.png", paisagem(nome, 320, 180))
     gravar("android/tv-banner-640x360.png", paisagem(nome, 640, 360))
     app = {"Sonyx": "Sonyx", "Tradyx": "Tradyx", "Horyx": "Horyx", "Tunyx": "Tunyx",
-           "OneNote": "OneNote+", "Explicações": "ContaExplica"}.get(proj, proj)
+           "Inkyx": "Inkyx", "Explicações": "ContaExplica"}.get(proj, proj)
     open(f"{base}/README.md", "w").write(README_KIT.format(app=app, nome=nome, proj=proj))
     return n + 2
 

@@ -14,7 +14,7 @@ Mestres a 1024 px em `png/<app>-1024.png`; camadas SVG em `svg/`.
 | Horários | `png/horarios-1024.png` | calendário + relógio |
 | Tunyx | `png/proxy-1024.png` | globo + setas |
 | Subyx | `png/subtitles-1024.png` | balão de legenda |
-| OneNote+ | `png/onenote-1024.png` | folha de notas + «+» |
+| Inkyx | `png/onenote-1024.png` | folha de notas + «+» |
 | Bolotyx | `png/porquinho-1024.png` | cara de porquinho |
 | Murdyx | `png/murdoku-1024.png` | lupa + «?» |
 | ContaExplica | `png/contaexplica-1024.png` | lâmpada |

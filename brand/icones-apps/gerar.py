@@ -152,7 +152,7 @@ ICONES = {
         detalhe=f'''<g stroke-linecap="round" filter="url(#brilho)">
           <path d="M330 420 h250" stroke="#6d28d9" stroke-width="30" opacity="0.85"/><path d="M620 420 h74" stroke="#6d28d9" stroke-width="30" opacity="0.85"/>
           <path d="M330 500 h120" stroke="#7c3aed" stroke-width="30" opacity="0.8"/><path d="M490 500 h204" stroke="#7c3aed" stroke-width="30" opacity="0.8"/></g>'''),
-    # OneNote+ — folha de notas com canto dobrado + linhas + «+»
+    # Inkyx — folha de notas com canto dobrado + linhas + «+»
     "onenote": dict(fundo=(800, 160, 170, 860, 990, 540),
         glifo='''<g fill="url(#vidroCor)">
           <path d="M300 196 H592 L716 320 V772 a56 56 0 0 1 -56 56 H300 a56 56 0 0 1 -56 -56 V252 a56 56 0 0 1 56 -56 Z"/></g>''',
@@ -194,7 +194,7 @@ ICONES = {
 }
 
 NOMES = {"sonyx": "Sonyx (A: S)", "sonyx-nota": "Sonyx (B: nota)", "tcg": "4online TCG", "altomar": "Nautyx", "eduaix": "Edyx", "horarios": "Horários", "proxy": "Tunyx", "subtitles": "Subyx",
-         "onenote": "OneNote+", "porquinho": "Bolotyx", "murdoku": "Murdyx", "contaexplica": "ContaExplica", "deployx-foguete": "Deployx"}
+         "onenote": "Inkyx", "porquinho": "Bolotyx", "murdoku": "Murdyx", "contaexplica": "ContaExplica", "deployx-foguete": "Deployx"}
 
 
 def camadas(nome):
