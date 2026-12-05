@@ -21,7 +21,7 @@ PROJETOS = {
               "public/icon-192.png", "public/icon-512.png", "public/icon-maskable-512.png", "public/icon.svg",
               "apps/apple/SonyxApp/Assets.xcassets/AppIcon.appiconset/*.png",
               "apps/android/app/src/main/res/drawable/sonyx_icon.png"]),
-    "PokCards": ("tcg", ["brand/icon*.png", "public/brand/icon*.png", "src/app/icon.png",
+    "Tradyx": ("tcg", ["brand/icon*.png", "public/brand/icon*.png", "src/app/icon.png",
                   "apps/apple/TCGApp/Assets.xcassets/AppIcon.appiconset/*.png",
                   "apps/apple/TCGApp/Assets.xcassets/Logo.imageset/*.png"]),
     "Nautyx": ("altomar", ["public/favicon-16x16.png", "public/favicon-32x32.png", "public/apple-touch-icon.png",
@@ -49,7 +49,7 @@ NOVOS = {
     "OneNote": {"src/app/icon.png": 512, "src/app/apple-icon.png": 180},
 }
 TVOS = {"Sonyx": "apps/apple/SonyxApp/Assets-tvOS.xcassets", "Nautyx": "apps/apple/Assets-tvOS.xcassets",
-        "PokCards": "apps/apple/Assets-tvOS.xcassets"}
+        "Tradyx": "apps/apple/Assets-tvOS.xcassets"}
 
 
 def mestre(nome):
@@ -216,7 +216,7 @@ def kit(proj):
     gravar("android/play-store-512.png", quadrado(nome, 512))
     gravar("android/tv-banner-320x180.png", paisagem(nome, 320, 180))
     gravar("android/tv-banner-640x360.png", paisagem(nome, 640, 360))
-    app = {"Sonyx": "Sonyx", "PokCards": "4online TCG", "Horyx": "Horyx", "Tunyx": "Tunyx",
+    app = {"Sonyx": "Sonyx", "Tradyx": "Tradyx", "Horyx": "Horyx", "Tunyx": "Tunyx",
            "OneNote": "OneNote+", "Explicações": "ContaExplica"}.get(proj, proj)
     open(f"{base}/README.md", "w").write(README_KIT.format(app=app, nome=nome, proj=proj))
     return n + 2
