@@ -75,8 +75,8 @@ def letra(ch, x=512, y=690, tam=520, peso=820):
 C1, C2 = "#e0f2fe", "#bae6fd"   # cores do detalhe (iguais às barras do Sonyx)
 
 ICONES = {
-    # Apps — grelha 2×2 de apps em vidro + seta de instalação a brilhar
-    "apps": dict(fundo=(820, 170, 170, 860, 990, 560),
+    # Appyx — grelha 2×2 de apps em vidro + seta de instalação a brilhar
+    "appyx": dict(fundo=(820, 170, 170, 860, 990, 560),
         glifo='''<g fill="url(#vidroCor)">
           <rect x="210" y="210" width="268" height="268" rx="68"/>
           <rect x="546" y="210" width="268" height="268" rx="68"/>
@@ -85,8 +85,8 @@ ICONES = {
         detalhe=f'''<g fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#brilho)">
           <path d="M680 598 V746 M622 692 L680 752 L738 692" stroke="{C1}" stroke-width="30"/>
           <path d="M618 780 H742" stroke="{C2}" stroke-width="22"/></g>'''),
-    # ops — linha de comando em vidro (> _) + visto de aprovação
-    "ops": dict(fundo=(820, 170, 170, 860, 990, 560),
+    # Taskyx — linha de comando em vidro (> _) + visto de aprovação
+    "taskyx": dict(fundo=(820, 170, 170, 860, 990, 560),
         glifo='''<g fill="none" stroke="url(#vidroCor)" stroke-linecap="round" stroke-linejoin="round" stroke-width="112">
           <path d="M270 330 L470 512 L270 694"/><path d="M560 700 H760"/></g>''',
         detalhe=f'''<g fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#brilho)">
@@ -184,14 +184,17 @@ ICONES = {
           <path fill-rule="evenodd" d="M450 236 a210 210 0 1 0 0.1 0 Z M450 316 a130 130 0 1 1 -0.1 0 Z"/>
           <line x1="630" y1="616" x2="800" y2="786" stroke="url(#vidroCor)" stroke-width="86" stroke-linecap="round"/></g>''',
         detalhe=f'''<g filter="url(#brilho)"><text x="450" y="500" text-anchor="middle" font-family="{FONTE}" style="font-weight:800" font-size="190" fill="{C1}">?</text></g>'''),
-    # ContaExplica — lâmpada (explicar, ideia) com filamento e raios
-    "contaexplica": dict(fundo=(820, 170, 160, 870, 990, 560),
-        glifo='''<g fill="url(#vidroCor)">
-          <circle cx="512" cy="430" r="206"/><rect x="418" y="560" width="188" height="112" rx="26"/>
-          <rect x="430" y="690" width="164" height="38" rx="19"/><rect x="452" y="744" width="120" height="38" rx="19"/></g>''',
-        detalhe=f'''<g fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#brilho)">
-          <path d="M462 590 V500 l25 -32 l25 32 l25 -32 l25 32 V590" stroke="{C1}" stroke-width="13"/>
-          <g stroke="{C2}" stroke-width="14"><path d="M512 130 V176"/><path d="M300 210 l32 32"/><path d="M724 210 l-32 32"/><path d="M220 420 H264"/><path d="M760 420 H804"/></g></g>'''),
+    # Contyx — calculadora minimalista (Opção B, aprovada pelo Pedro)
+    "contyx": dict(fundo=(820, 170, 170, 860, 990, 560),
+        glifo='''<g fill="url(#vidroCor)"><rect x="220" y="180" width="584" height="664" rx="112"/></g>''',
+        detalhe=f'''<g filter="url(#brilho)">
+          <rect x="306" y="264" width="412" height="132" rx="34" fill="#0f172a" opacity="0.55"/>
+          <rect x="306" y="264" width="412" height="132" rx="34" fill="none" stroke="{C1}" stroke-width="14"/>
+          <path d="M580 330 h86" fill="none" stroke="{C1}" stroke-width="18" stroke-linecap="round"/>
+          <circle cx="364" cy="500" r="38" fill="{C1}"/><circle cx="512" cy="500" r="38" fill="{C1}"/><circle cx="660" cy="500" r="38" fill="{C2}"/>
+          <circle cx="364" cy="636" r="38" fill="{C1}"/><circle cx="512" cy="636" r="38" fill="{C1}"/>
+          <circle cx="364" cy="736" r="38" fill="{C1}"/><circle cx="512" cy="736" r="38" fill="{C1}"/>
+          <rect x="622" y="598" width="76" height="176" rx="38" fill="{C2}"/></g>'''),
     # Deployx — foguete em vidro + chama (opção B de 4, escolhida pelo Pedro a 05/12/2026)
     "deployx-foguete": dict(fundo=(820, 170, 170, 860, 990, 560),
         glifo='''<g fill="url(#vidroCor)">
@@ -203,8 +206,8 @@ ICONES = {
           <path d="M812 200 q9 46 52 55 q-43 9 -52 55 q-9 -46 -52 -55 q43 -9 52 -55z" fill="{C1}"/></g>'''),
 }
 
-NOMES = {"apps": "Apps", "ops": "ops", "sonyx": "Sonyx (A: S)", "sonyx-nota": "Sonyx (B: nota)", "tcg": "Tradyx", "altomar": "Nautyx", "eduaix": "Edyx", "horarios": "Horyx", "proxy": "Tunyx", "subtitles": "Subyx",
-         "onenote": "Inkyx", "porquinho": "Bolotyx", "murdoku": "Murdyx", "contaexplica": "ContaExplica", "deployx-foguete": "Deployx"}
+NOMES = {"appyx": "Appyx", "taskyx": "Taskyx", "sonyx": "Sonyx (A: S)", "sonyx-nota": "Sonyx (B: nota)", "tcg": "Tradyx", "altomar": "Nautyx", "eduaix": "Edyx", "horarios": "Horyx", "proxy": "Tunyx", "subtitles": "Subyx",
+         "onenote": "Inkyx", "porquinho": "Bolotyx", "murdoku": "Murdyx", "contyx": "Contyx", "deployx-foguete": "Deployx"}
 
 
 def camadas(nome):

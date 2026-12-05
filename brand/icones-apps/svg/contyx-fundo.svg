@@ -3,7 +3,7 @@
   <radialGradient id="fV" cx="820" cy="170" r="620" gradientUnits="userSpaceOnUse">
     <stop offset="0%" stop-color="#8b5cf6"/><stop offset="35%" stop-color="#7C3AED" stop-opacity="0.85"/>
     <stop offset="70%" stop-color="#2a1259" stop-opacity="0.55"/><stop offset="100%" stop-color="#050816" stop-opacity="0"/></radialGradient>
-  <radialGradient id="fM" cx="160" cy="870" r="560" gradientUnits="userSpaceOnUse">
+  <radialGradient id="fM" cx="170" cy="860" r="560" gradientUnits="userSpaceOnUse">
     <stop offset="0%" stop-color="#EC4899" stop-opacity="0.9"/><stop offset="45%" stop-color="#be2a7a" stop-opacity="0.5"/>
     <stop offset="100%" stop-color="#050816" stop-opacity="0"/></radialGradient>
   <radialGradient id="fC" cx="990" cy="560" r="330" gradientUnits="userSpaceOnUse">

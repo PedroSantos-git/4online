@@ -3,7 +3,7 @@
   <radialGradient id="fV" cx="820" cy="170" r="620" gradientUnits="userSpaceOnUse">
     <stop offset="0%" stop-color="#8b5cf6"/><stop offset="35%" stop-color="#7C3AED" stop-opacity="0.85"/>
     <stop offset="70%" stop-color="#2a1259" stop-opacity="0.55"/><stop offset="100%" stop-color="#050816" stop-opacity="0"/></radialGradient>
-  <radialGradient id="fM" cx="160" cy="870" r="560" gradientUnits="userSpaceOnUse">
+  <radialGradient id="fM" cx="170" cy="860" r="560" gradientUnits="userSpaceOnUse">
     <stop offset="0%" stop-color="#EC4899" stop-opacity="0.9"/><stop offset="45%" stop-color="#be2a7a" stop-opacity="0.5"/>
     <stop offset="100%" stop-color="#050816" stop-opacity="0"/></radialGradient>
   <radialGradient id="fC" cx="990" cy="560" r="330" gradientUnits="userSpaceOnUse">
@@ -38,6 +38,5 @@
     <feGaussianBlur in="SourceGraphic" stdDeviation="10" result="g"/>
     <feMerge><feMergeNode in="g"/><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge>
   </filter>
- </defs><rect width="1024" height="1024" fill="#000"/><g fill="#ffffff">
-          <circle cx="512" cy="430" r="206"/><rect x="418" y="560" width="188" height="112" rx="26"/>
-          <rect x="430" y="690" width="164" height="38" rx="19"/><rect x="452" y="744" width="120" height="38" rx="19"/></g></svg>
+ </defs><rect width="1024" height="1024" fill="#000"/><g fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" stroke-width="112">
+          <path d="M270 330 L470 512 L270 694"/><path d="M560 700 H760"/></g></svg>

@@ -17,8 +17,9 @@ Mestres a 1024 px em `png/<app>-1024.png`; camadas SVG em `svg/`.
 | Inkyx | `png/onenote-1024.png` | folha de notas + «+» |
 | Bolotyx | `png/porquinho-1024.png` | cara de porquinho |
 | Murdyx | `png/murdoku-1024.png` | lupa + «?» |
-| ContaExplica | `png/contaexplica-1024.png` | lâmpada |
-| ops | `png/ops-1024.png` | «>_» em vidro + visto (aplicado em `ops/public/`) |
+| Contyx | `png/contyx-1024.png` | calculadora minimalista (opção B, aprovada pelo Pedro) |
+| Taskyx | `png/taskyx-1024.png` | «>_» em vidro + visto (opção A) |
+| Appyx | `png/appyx-1024.png` | grelha 2×2 + seta de descarga (opção A) |
 | Deployx | `png/deployx-foguete-1024.png` | foguete em vidro + chama (opção B de 4, escolhida a 05/12/2026; aplicado em `Deployx/public/`) |
 
 O 4online mantém o seu ícone (`brand/4online-icon-*`).

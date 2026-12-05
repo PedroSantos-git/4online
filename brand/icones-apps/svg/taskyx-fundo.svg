@@ -3,7 +3,7 @@
   <radialGradient id="fV" cx="820" cy="170" r="620" gradientUnits="userSpaceOnUse">
     <stop offset="0%" stop-color="#8b5cf6"/><stop offset="35%" stop-color="#7C3AED" stop-opacity="0.85"/>
     <stop offset="70%" stop-color="#2a1259" stop-opacity="0.55"/><stop offset="100%" stop-color="#050816" stop-opacity="0"/></radialGradient>
-  <radialGradient id="fM" cx="160" cy="870" r="560" gradientUnits="userSpaceOnUse">
+  <radialGradient id="fM" cx="170" cy="860" r="560" gradientUnits="userSpaceOnUse">
     <stop offset="0%" stop-color="#EC4899" stop-opacity="0.9"/><stop offset="45%" stop-color="#be2a7a" stop-opacity="0.5"/>
     <stop offset="100%" stop-color="#050816" stop-opacity="0"/></radialGradient>
   <radialGradient id="fC" cx="990" cy="560" r="330" gradientUnits="userSpaceOnUse">
@@ -38,6 +38,8 @@
     <feGaussianBlur in="SourceGraphic" stdDeviation="10" result="g"/>
     <feMerge><feMergeNode in="g"/><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge>
   </filter>
- </defs><g fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#brilho)">
-          <path d="M462 590 V500 l25 -32 l25 32 l25 -32 l25 32 V590" stroke="#e0f2fe" stroke-width="13"/>
-          <g stroke="#bae6fd" stroke-width="14"><path d="M512 130 V176"/><path d="M300 210 l32 32"/><path d="M724 210 l-32 32"/><path d="M220 420 H264"/><path d="M760 420 H804"/></g></g></svg>
+ </defs>
+  <rect width="1024" height="1024" fill="#050816"/>
+  <rect width="1024" height="1024" fill="url(#fV)"/>
+  <rect width="1024" height="1024" fill="url(#fM)"/>
+  <rect width="1024" height="1024" fill="url(#fC)"/></svg>
