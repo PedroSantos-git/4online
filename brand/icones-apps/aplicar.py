@@ -40,8 +40,8 @@ PROJETOS = {
     "Proxy": ("proxy", ["public/icons/*.png", "public/icons/*.svg"]),
     "PT-PT": ("subtitles", []),
     "OneNote": ("onenote", ["src/app/favicon.ico"]),
-    "Porquinho": ("porquinho", []),
-    "SudoMurder": ("murdoku", []),
+    "Bolotyx": ("porquinho", []),
+    "Murdyx": ("murdoku", []),
     "Explicações": ("contaexplica", ["favicon.svg"]),
 }
 # Ficheiros novos (caminho → tamanho) para projetos sem conjunto de ícones completo
@@ -217,7 +217,7 @@ def kit(proj):
     gravar("android/tv-banner-320x180.png", paisagem(nome, 320, 180))
     gravar("android/tv-banner-640x360.png", paisagem(nome, 640, 360))
     app = {"Sonyx": "Sonyx", "PokCards": "4online TCG", "Horyx": "Horyx", "Proxy": "SantosProxy",
-           "PT-PT": "Santos Subtitles", "OneNote": "OneNote+", "SudoMurder": "Murdoku", "Explicações": "ContaExplica"}.get(proj, proj)
+           "PT-PT": "Santos Subtitles", "OneNote": "OneNote+", "Explicações": "ContaExplica"}.get(proj, proj)
     open(f"{base}/README.md", "w").write(README_KIT.format(app=app, nome=nome, proj=proj))
     return n + 2
 

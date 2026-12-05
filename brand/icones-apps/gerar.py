@@ -168,7 +168,7 @@ ICONES = {
           <ellipse cx="512" cy="610" rx="108" ry="76" fill="none" stroke="{C1}" stroke-width="14"/>
           <ellipse cx="476" cy="610" rx="18" ry="26" fill="{C2}"/><ellipse cx="548" cy="610" rx="18" ry="26" fill="{C2}"/>
           <circle cx="410" cy="470" r="22" fill="#4c1d95"/><circle cx="614" cy="470" r="22" fill="#4c1d95"/></g>'''),
-    # Murdoku — lupa de detetive com «?» dentro
+    # Murdyx — lupa de detetive com «?» dentro
     "murdoku": dict(fundo=(800, 170, 170, 860, 990, 560),
         glifo='''<g fill="url(#vidroCor)">
           <path fill-rule="evenodd" d="M450 236 a210 210 0 1 0 0.1 0 Z M450 316 a130 130 0 1 1 -0.1 0 Z"/>
@@ -194,7 +194,7 @@ ICONES = {
 }
 
 NOMES = {"sonyx": "Sonyx (A: S)", "sonyx-nota": "Sonyx (B: nota)", "tcg": "4online TCG", "altomar": "Nautyx", "eduaix": "Edyx", "horarios": "Horários", "proxy": "SantosProxy", "subtitles": "Santos Subtitles",
-         "onenote": "OneNote+", "porquinho": "Porquinho", "murdoku": "Murdoku", "contaexplica": "ContaExplica", "deployx-foguete": "Deployx"}
+         "onenote": "OneNote+", "porquinho": "Bolotyx", "murdoku": "Murdyx", "contaexplica": "ContaExplica", "deployx-foguete": "Deployx"}
 
 
 def camadas(nome):

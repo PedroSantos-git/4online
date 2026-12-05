@@ -15,8 +15,8 @@ Mestres a 1024 px em `png/<app>-1024.png`; camadas SVG em `svg/`.
 | SantosProxy | `png/proxy-1024.png` | globo + setas |
 | Santos Subtitles | `png/subtitles-1024.png` | balão de legenda |
 | OneNote+ | `png/onenote-1024.png` | folha de notas + «+» |
-| Porquinho | `png/porquinho-1024.png` | cara de porquinho |
-| Murdoku | `png/murdoku-1024.png` | lupa + «?» |
+| Bolotyx | `png/porquinho-1024.png` | cara de porquinho |
+| Murdyx | `png/murdoku-1024.png` | lupa + «?» |
 | ContaExplica | `png/contaexplica-1024.png` | lâmpada |
 | ops | `png/ops-1024.png` | «>_» em vidro + visto (aplicado em `ops/public/`) |
 | Deployx | `png/deployx-foguete-1024.png` | foguete em vidro + chama (opção B de 4, escolhida a 05/12/2026; aplicado em `Deployx/public/`) |
