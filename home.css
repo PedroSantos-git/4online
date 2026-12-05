@@ -50,6 +50,15 @@ a.tile:focus-visible { outline: 3px solid var(--accent-2); outline-offset: 3px; 
 .tile.service .shot { aspect-ratio: 16 / 9; }
 .tile.service h4 { font-size: 1.3rem; }
 
+/* Card inicial de destaque para apps.4online.pt */
+.apps-banner { margin-top: 8px; }
+.apps-banner .tile.wide { grid-column: auto; }
+.apps-banner .tile.wide .shot { width: 42%; }
+.apps-banner .tile.wide h4 { font-size: 1.35rem; }
+@media (max-width: 720px) {
+	.apps-banner .tile.wide .shot { width: 100%; }
+}
+
 /* Cartão largo (com sub-cartões ao lado da imagem) */
 .tile.wide { grid-column: span 2; flex-direction: row; }
 .tile.wide .shot { width: 52%; height: auto; min-height: 100%; aspect-ratio: auto; border-bottom: 0; border-right: 1px solid var(--line); }
