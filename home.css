@@ -50,7 +50,7 @@ a.tile:focus-visible { outline: 3px solid var(--accent-2); outline-offset: 3px; 
 .tile.service .shot { aspect-ratio: 16 / 9; }
 .tile.service h4 { font-size: 1.3rem; }
 
-/* Card inicial de destaque para apps.4online.pt */
+/* Card inicial de destaque para appyx.4online.pt */
 .apps-banner { margin-top: 8px; }
 .apps-banner .tile.wide { grid-column: auto; }
 .apps-banner .tile.wide .shot { width: 42%; }
