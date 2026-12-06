@@ -1,6 +1,6 @@
 {
   "uid": "dx-aa0b2e0529",
   "nome": "4online",
-  "versao": "1.0",
-  "nota": "Identidade deste projeto no Deployx (deployx.4online.pt). Não mudar o uid: é por ele que o Deployx reconhece a pasta/repo mesmo depois de mudar de nome. «versao» = X.Y (só muda quando o Pedro pedir); a versão é X.Y.Z, com Z = commits desde a mudança dessa linha."
+  "versao": "1.0.62",
+  "nota": "Identidade deste projeto no Deployx (deployx.4online.pt). Não mudar o uid: é por ele que o Deployx reconhece a pasta/repo mesmo depois de mudar de nome. «versao» = X.Y.Z do commit que muda esta linha; cada commit seguinte soma 1 ao Z. X e Y só mudam quando o Pedro pedir."
 }
