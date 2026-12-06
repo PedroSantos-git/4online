@@ -28,7 +28,7 @@ cd brand/icones-apps && python3 gerar.py    # ícones das apps (Chrome headless,
 "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --force-dark-mode --window-size=1280,800 --screenshot=<tmp.png> <url>
 sips -s format jpeg -s formatOptions 72 --resampleWidth 800 <tmp.png> --out img/<nome>.jpg
 ```
-Deploy: push para `main` + confirmar deploy na Vercel (`vercel --prod` se o webhook GitHub não disparar); confirmar em https://www.4online.pt.
+Deploy de produção na Vercel (só a pedido do Pedro ou pelo botão do Deployx; o push não publica, regra de 06/12/2026); confirmar deploy na Vercel; confirmar em https://www.4online.pt.
 
 ## Regras da página
 - **Só os projetos que são pastas de `~/Code`, e todos eles** (D1 do `~/Code/PLANO-GERAL.md`). Sites sem pasta não entram.
